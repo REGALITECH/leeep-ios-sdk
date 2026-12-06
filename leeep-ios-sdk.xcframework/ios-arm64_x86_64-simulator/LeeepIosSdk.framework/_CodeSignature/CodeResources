@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		KKLYvMA+PtvUoqmc2rBxQernYn8=
+		78Hi+OeaEdWLnjj956Jg1Vfl8UM=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		1j/d9dXAhIIvxkD9dvGjSvE5FSI=
+		kzCJz24N7trbClzJFxJ1dm4g1Wk=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		KKLYvMA+PtvUoqmc2rBxQernYn8=
+		78Hi+OeaEdWLnjj956Jg1Vfl8UM=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		i9tUSCErf5oUUpOgOujvRvwH7jk=
+		dCVkPZjpq/Z2D0aUTRfxHrYmJxM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,7 +85,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8+LSYDgQ3QtM0y4LA7TAKRF5YKaSkBFZs3VC5w+Q4cw=
+			5UbR3zlVG5G27HpEpAcYMRYG17Wg0z4g4vJ3W4F6zeg=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -113,14 +113,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rp81wApVKvPh+2OguttHoh4dmKD10StDj+1HFhpkAMs=
+			Fwg7xR1FFjq14IDwcv+HnXkz1foBSgPoW2d5InQzvF4=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8+LSYDgQ3QtM0y4LA7TAKRF5YKaSkBFZs3VC5w+Q4cw=
+			5UbR3zlVG5G27HpEpAcYMRYG17Wg0z4g4vJ3W4F6zeg=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -148,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XXuPnDK7FFcoyYtQPmPKO7OaSlZeIqh33nHhHqSss+Y=
+			vboeDfl2GdjIyTh5hx6gDaSIZJ/aVW6w3pxCkn+xQ88=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -6805,6 +6805,13 @@
         "printedName": "WebKit",
         "declKind": "Import",
         "moduleName": "LeeepIosSdk"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "LeeepIosSdk"
       }
     ],
     "json_format_version": 8
@@ -6820,322 +6827,364 @@
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 1656,
+      "offset": 1795,
       "length": 6,
       "value": "\"{id}\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 1691,
+      "offset": 1830,
       "length": 8,
       "value": "\"{slug}\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 1737,
+      "offset": 1876,
       "length": 18,
       "value": "\"leeep_product_id\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 1799,
+      "offset": 1938,
       "length": 24,
       "value": "\"leeep_sdk_capabilities\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 2079,
+      "offset": 2218,
       "length": 31,
       "value": "\"native_short_video_fullscreen\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 2277,
+      "offset": 2416,
       "length": 21,
       "value": "\"host_scroll_request\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 2595,
+      "offset": 2734,
       "length": 15,
       "value": "\"host_viewport\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 3101,
+      "offset": 3240,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 3169,
+      "offset": 3308,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 14370,
+      "offset": 14509,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "Dictionary",
-      "offset": 15572,
+      "offset": 15711,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 19034,
+      "offset": 19173,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 19084,
+      "offset": 19223,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 19145,
+      "offset": 19284,
       "length": 28,
       "value": "\"leeep_search_filter_submit\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 19204,
+      "offset": 19343,
       "length": 18,
       "value": "\"leeep_pager_link\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 19258,
+      "offset": 19397,
       "length": 13,
       "value": "\"LeeepIosSdk\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 19814,
+      "offset": 19953,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 19847,
+      "offset": 19986,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 19898,
+      "offset": 20037,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 19989,
+      "offset": 20128,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "FloatLiteral",
-      "offset": 20169,
+      "offset": 20308,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
-      "kind": "StringLiteral",
-      "offset": 28265,
-      "length": 6,
-      "value": "\"-._~\""
-    },
-    {
-      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 29121,
+      "offset": 27954,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 33621,
+      "offset": 33289,
       "length": 12,
       "value": "\"product_id\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 33667,
+      "offset": 33335,
       "length": 17,
       "value": "\"cart_product_id\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 33717,
+      "offset": 33385,
       "length": 15,
       "value": "\"reviewer_type\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 35826,
+      "offset": 35542,
       "length": 259,
       "value": "\"document.addEventListener('onLeeepContentsRendered', e => {\n    window.webkit.messageHandlers.LeeepIosSdk.postMessage(JSON.stringify({\n        doneSeeMore: true,\n        loadedLength: (e.detail.staff_posts || e.detail.staffs || []).length\n    }));\n});\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 36265,
+      "offset": 35981,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 36316,
+      "offset": 36032,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 37616,
+      "offset": 37370,
       "length": 79,
       "value": "\"[LEEEP SDK Log] ignored openShortVideoViewer message: missing required fields\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 37897,
+      "offset": 37651,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 37947,
+      "offset": 37701,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 38015,
+      "offset": 37769,
       "length": 21,
       "value": "\"sdk_filter_bridge=1\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 45845,
+      "offset": 45004,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 45856,
+      "offset": 45015,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 49633,
+      "offset": 48792,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 54275,
+      "offset": 53657,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "StringLiteral",
-      "offset": 54809,
+      "offset": 54191,
       "length": 13,
       "value": "\"LeeepIosSdk\""
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 54935,
+      "offset": 54317,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 61003,
+      "offset": 58027,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 63901,
+      "offset": 58108,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
+      "kind": "StringLiteral",
+      "offset": 58255,
+      "length": 64,
+      "value": "\"await window.initializeLeeepReviewFilter(JSON.parse(payload));\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
+      "kind": "StringLiteral",
+      "offset": 58349,
+      "length": 9,
+      "value": "\"payload\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
+      "kind": "StringLiteral",
+      "offset": 58472,
+      "length": 77,
+      "value": "\"[LEEEP SDK Error] レビュー絞り込みの初期化に失敗しました\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
+      "kind": "StringLiteral",
+      "offset": 58724,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
+      "kind": "BooleanLiteral",
+      "offset": 58758,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
+      "kind": "BooleanLiteral",
+      "offset": 61433,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
+      "kind": "BooleanLiteral",
+      "offset": 64331,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 63947,
+      "offset": 64377,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 63987,
+      "offset": 64417,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "BooleanLiteral",
-      "offset": 65917,
+      "offset": 66347,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 65966,
+      "offset": 66396,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepIosSdk.swift",
       "kind": "IntegerLiteral",
-      "offset": 66198,
+      "offset": 66628,
       "length": 2,
       "value": "12"
     },
@@ -7224,6 +7273,13 @@
       "value": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~\""
     },
     {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepReviewFilterPopupRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 662,
+      "length": 76,
+      "value": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~!*'()%+\""
+    },
+    {
       "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepShortVideoViewer.swift",
       "kind": "StringLiteral",
       "offset": 993,
@@ -7285,6 +7341,62 @@
       "offset": 1673,
       "length": 3,
       "value": "1.5"
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepShortVideoViewerController.swift",
+      "kind": "StringLiteral",
+      "offset": 12760,
+      "length": 79,
+      "value": "\"[LEEEP SDK Log] closing short video viewer (tagId: \""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepShortVideoViewerController.swift",
+      "kind": "StringLiteral",
+      "offset": 12837,
+      "length": 1,
+      "value": "\")\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepTagHTMLBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 136,
+      "length": 67,
+      "value": "\"https:\/\/cdn.jsdelivr.net\/npm\/vconsole@3.15.1\/dist\/vconsole.min.js\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepTagHTMLBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 239,
+      "length": 73,
+      "value": "\"sha384-XBaXkO24GFHDdwfHdBF1YzWHG0GTdozumNQq\/LXxfFP5Lgzhdx0INxn9BH+UyaR2\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepTagHTMLBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 353,
+      "length": 18,
+      "value": "\"leeep_pager_link\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepTagHTMLBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 420,
+      "length": 28,
+      "value": "\"leeep_search_filter_submit\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepTagHTMLBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 583,
+      "length": 6,
+      "value": "\"-._~\""
+    },
+    {
+      "filePath": "\/Users\/k-inada\/src\/leeep_all\/lib\/leeep-ios-sdk-internal\/LeeepIosSdk\/LeeepIosSdk\/LeeepTagHTMLBuilder.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9617,
+      "length": 5,
+      "value": "false"
     }
   ]
 }

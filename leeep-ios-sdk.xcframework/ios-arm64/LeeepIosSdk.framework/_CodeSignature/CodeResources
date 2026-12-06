@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		KKLYvMA+PtvUoqmc2rBxQernYn8=
+		78Hi+OeaEdWLnjj956Jg1Vfl8UM=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		rgOZ6vNE2opVLZnKhIkDqCim63Q=
+		mbcDE8HB4fm9R7kLXm/TkXN8ExM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -65,7 +65,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8+LSYDgQ3QtM0y4LA7TAKRF5YKaSkBFZs3VC5w+Q4cw=
+			5UbR3zlVG5G27HpEpAcYMRYG17Wg0z4g4vJ3W4F6zeg=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -93,7 +93,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qbTXMn1I8UinJ3nJTspRN9bDCzGccmilfsDm6N4RrEQ=
+			EJhcgQYuWZ1fLVf41BrKy6spTEL6H1t1UKCXg5G0CTA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
