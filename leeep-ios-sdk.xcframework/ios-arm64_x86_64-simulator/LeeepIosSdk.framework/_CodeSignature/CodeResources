@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		AQX5paSaJkfzPU3m326VVD+YMlY=
+		Ca/EtQn5XYlBKAaW1zkuZJmWaqY=
 		</data>
 		<key>LICENSE</key>
 		<data>
@@ -18,43 +18,43 @@
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		78Hi+OeaEdWLnjj956Jg1Vfl8UM=
+		zG/mQIR0J4qgYYsRpYWcMaPROQ4=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		86OobJYNxIzkVJMcY55ZOsJ78E0=
+		2KevTirMDIIgoX34UlMkz9RZC84=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		gES1He7lJIbCqhp0V0bJEhTKPvE=
+		pxHzSNiSuX+YNNZABXhMp61uxKY=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		86OobJYNxIzkVJMcY55ZOsJ78E0=
+		2KevTirMDIIgoX34UlMkz9RZC84=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		kzCJz24N7trbClzJFxJ1dm4g1Wk=
+		8HJoPt0B0mQgYSueoIco00Jhg5M=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		78Hi+OeaEdWLnjj956Jg1Vfl8UM=
+		zG/mQIR0J4qgYYsRpYWcMaPROQ4=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		YBP67MzVzcd4BAmRrY5QHOlg7SI=
+		lIiAJRwXzg1iALq9xLGgouQw2Pw=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		lR1KWuACZfMqX3XTUIsCUeioIxE=
+		f3JpKAaviO3egIlk3AYOFH1QG0Y=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		YBP67MzVzcd4BAmRrY5QHOlg7SI=
+		lIiAJRwXzg1iALq9xLGgouQw2Pw=
 		</data>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		dCVkPZjpq/Z2D0aUTRfxHrYmJxM=
+		R7EUb4Yi4eBUOkyrx1LqVIZ8gVk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,70 +85,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5UbR3zlVG5G27HpEpAcYMRYG17Wg0z4g4vJ3W4F6zeg=
+			e0ardDcbj5jsWtOR2SuuHn/5a6wXpbchExIsn5hWYzc=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			G3yWmvrQ+Ac9r/Mk5FMablyzprW2tC6qFZ8x/QW7XDE=
+			rVQA7h37FmhH1wqF+11f6Z+CQDfxOY4mO4E8uWseDWI=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CGRkDhy8heTcM8mm63ZJnw3fQPl12yZ1ia3zL4YNSRM=
+			ZtcQeulD1pju9y7fJoUsgV1ypRUeXlJUjGuPQvXcHBU=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			G3yWmvrQ+Ac9r/Mk5FMablyzprW2tC6qFZ8x/QW7XDE=
+			rVQA7h37FmhH1wqF+11f6Z+CQDfxOY4mO4E8uWseDWI=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fwg7xR1FFjq14IDwcv+HnXkz1foBSgPoW2d5InQzvF4=
+			wAQdkogK6njwPyG+v1AJnddl3vBcUKol2IIDTVKy1cw=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5UbR3zlVG5G27HpEpAcYMRYG17Wg0z4g4vJ3W4F6zeg=
+			e0ardDcbj5jsWtOR2SuuHn/5a6wXpbchExIsn5hWYzc=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aX82NZCLoAaE+uBUt4tbbWcg6xaZ607dlk9a2NAgco0=
+			nY9d7VKPKUZaHMXIVyXhJU1WDocqLxI4i1tcZVj7WCY=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HC3doESJe65uLYp3gTSMHEdH85ptwCgBQzYaaxKyg28=
+			FoDzKveUxe6cN6rvVuHw1eEGc/N/OTi7cyWD2/deoRA=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aX82NZCLoAaE+uBUt4tbbWcg6xaZ607dlk9a2NAgco0=
+			nY9d7VKPKUZaHMXIVyXhJU1WDocqLxI4i1tcZVj7WCY=
 			</data>
 		</dict>
 		<key>Modules/LeeepIosSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vboeDfl2GdjIyTh5hx6gDaSIZJ/aVW6w3pxCkn+xQ88=
+			+1WfZnlzJo/xaGG/azCuwSi+40jX9gbZehyIyF3I5RA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
